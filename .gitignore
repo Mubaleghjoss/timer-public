@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+timer_config.json
+*.log
+.pytest_cache/
